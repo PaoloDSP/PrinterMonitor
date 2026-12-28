@@ -1,0 +1,38 @@
+# Environnements Python et caches
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build PyInstaller
+build/
+dist/
+
+# Sauvegardes et archives locales
+_backup/
+_archive/
+*.bak
+*.bak.ori
+
+# Données et fichiers créés par l'application à l'usage (propres à chaque poste)
+printer_monitor_config.json
+printer_monitor_windows.json
+printer_monitor_history.db
+printer_monitor_certs.json
+printer_monitor_reconcile_map.json
+printer_monitor_presta_sync.jsonl
+printer_monitor*.log
+*.db-journal
+
+# Données métier (CMDB, inventaire prestataire, stock) : jamais dans le dépôt
+Presta*.xlsm
+*Gestion_consommables_*.xlsx
+Gestions des consommables/
+Inventaires stock/
+printer_monitor_stock_cache.json
+printer_monitor_equipement_modeles.json
+printer_monitor_ss2t_cache.json
+SS2T*.xlsx
+Stock global*.xlsx
+Proposition commande*.xlsx
+~$*
